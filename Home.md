@@ -14,7 +14,7 @@
 
 #### [Code Structure](https://github.com/ahawkes77/todo_list/wiki/Code-Structure)
 
-#### [Running the Application](https://github.com/ahawkes77/todo_list/wiki/Running-the)
+#### [Running the Application](https://github.com/ahawkes77/todo_list/wiki/Running-the-Application)
 
 #### How to run / build / deploy the application
 
