@@ -12,7 +12,7 @@
 
 ## First set of headings
 
-#### Code Structure
+#### [Code Structure](https://github.com/ahawkes77/todo_list/wiki/Code-Structure)
 
 #### How to run / build / deploy the application
 
