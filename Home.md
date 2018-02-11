@@ -12,7 +12,7 @@
 
 ## First set of headings
 
-#### Coding/Naming Conventions
+#### Code Structure
 
 #### How to run / build / deploy the application
 
