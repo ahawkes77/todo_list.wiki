@@ -6,6 +6,6 @@ Once you have started entering items, the will start forming a list. You will se
 
 If you want to get rid of the completed tasks from the view, select *clear completed*, but this cannot be reversed later.
 
->The application is in its developmental phase and, at the moment, is quite basic. There are several opportunities to enhance the application. Some options are provided in the [enhancements section](include link here) section of this documentation.
+>The application is in its developmental phase and, at the moment, is quite basic. There are several opportunities to enhance the application. Some options are provided in the [enhancements section](https://github.com/ahawkes77/todo_list/wiki/Enhancements) section of this documentation.
 
 
