@@ -4,4 +4,4 @@
 ##### [Architecture](https://github.com/ahawkes77/todo_list/wiki/Architecture)
 ##### [Testing](https://github.com/ahawkes77/todo_list/wiki/Testing)
 ##### [Issues](https://github.com/ahawkes77/todo_list/wiki/Issues)
-##### [Enhancement](https://github.com/ahawkes77/todo_list/wiki/Enhancement)
+##### [Enhancement](https://github.com/ahawkes77/todo_list/wiki/Enhancements)
