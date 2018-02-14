@@ -9,8 +9,6 @@ There were also a number of specs which were set up – (is this different from 
 
 ### Performance Testing 
 
-The application performs well overall. In terms of ….. [include some information here about the outcomes of the lighthouse testing]. 
-
 Because the application is not yet live, it has been difficult to test accurately in relation to the load speed and to identify any latency issues. However, some audits have been carried out on similar websites, and the reports on their performance provide some useful guidance on what we could do to ensure that our application runs and performs at an optimal level. Some recommendations are:
 
 **Ensure it is a progressive web app**
