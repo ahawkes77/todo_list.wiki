@@ -41,6 +41,6 @@ Because the application is not yet live, it has been difficult to test accuratel
 
 ### Tree shaking
 
-The code at the moment is reasonably tight and works well. However, the application is still in its developmental phase and it would be good to build in some additional features (see [enhancements]( https://github.com/ahawkes77/todo_list/wiki/Enhancement). 
+The code at the moment is reasonably tight and works well. However, the application is still in its developmental phase and it would be good to build in some additional features (see [enhancements]( https://github.com/ahawkes77/todo_list/wiki/Enhancement)). 
 
 When implementing some of these additional features, it will be possible to leverage of some of the existing code, however, there is a risk of duplication. When the process has been completed, it might be useful to do some tree shaking and get rid of any dead code. I recommend using rollout to do this. It is simple to install and you can find instructions on how to do this by [clicking here]( https://www.npmjs.com/package/rollout).
