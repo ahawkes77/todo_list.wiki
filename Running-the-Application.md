@@ -1,5 +1,6 @@
 ### Getting Started
 
+>The application is in its developmental phase and, at the moment, is quite basic. There are several opportunities to enhance the application. Some options are provided in the [enhancements section](https://github.com/ahawkes77/todo_list/wiki/Enhancements) section of this documentation.
 #### Create
 
 When you open the application for the first time, you will be able to start entering items on the todo list. Simply enter the item that you wish to include in the text input field and press enter (check).
@@ -32,6 +33,6 @@ To delete an item………….. (can you do it before it is completed? Can you o
 Please note that once you delete an item from the list, the deletion is permanent and you will not be able to retrieve it later.
 
 
->The application is in its developmental phase and, at the moment, is quite basic. There are several opportunities to enhance the application. Some options are provided in the [enhancements section](https://github.com/ahawkes77/todo_list/wiki/Enhancements) section of this documentation.
+
 
 
