@@ -1,10 +1,36 @@
-#### Getting Started
+### Getting Started
 
-When you open the application for the first time, you will be able to start entering items on the todo list.
+#### Create
 
-Once you have started entering items, the will start forming a list. You will see that you will now be able to filter the list. The default setting is to show **all** items, but you can toggle to view only those which have been completed, or those which are active. 
+When you open the application for the first time, you will be able to start entering items on the todo list. Simply enter the item that you wish to include in the text input field and press enter (check).
+You can enter as many items as you wish. 
 
-If you want to get rid of the completed tasks from the view, select *clear completed*, but this cannot be reversed later.
+#### Read
+
+To read the todo , simply open the application. This will default to a view of all todo list items, including those which have been completed but not yet deleted from the database.
+
+To view only the active items on the todo list, select “active”. This will filter the list and display only the items which have not yet been completed.
+
+To view only the completed items that are on the todo list, select “completed”. This will filter the list and display only the items which have been completed.
+
+To return to the default state – that is, all list items – click on select “all”. This will filter the list and display all items.
+
+#### Update
+
+To add an item, see the information under create. There are two types of update which are permitted within this application: updating the task, and updating the status of the task.
+
+To update the task, simply double click on the item you wish to amend. This will allow you to enter the item directly and amend the taks (eg, change “buy milk” to “buy low-fat milk”).
+
+To update the status of the task, select the radio button alongside the list item. This will now record the item as having been completed and place a line through the list, much as you used to do when you wrote these things down!
+
+#### Delete
+
+Updating the status of a list item to ‘completed’ will not delete the item from your application and you will still see it in either the “all” or the “completed” filters of the list. 
+
+To delete an item………….. (can you do it before it is completed? Can you only do some items, or will it be all completed items?)
+
+Please note that once you delete an item from the list, the deletion is permanent and you will not be able to retrieve it later.
+
 
 >The application is in its developmental phase and, at the moment, is quite basic. There are several opportunities to enhance the application. Some options are provided in the [enhancements section](https://github.com/ahawkes77/todo_list/wiki/Enhancements) section of this documentation.
 
