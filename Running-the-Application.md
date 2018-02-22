@@ -28,7 +28,7 @@ To update the status of the task, select the radio button alongside the list ite
 
 Updating the status of a list item to ‘completed’ will not delete the item from your application and you will still see it in either the “all” or the “completed” filters of the list. 
 
-To delete an item………….. (can you do it before it is completed? Can you only do some items, or will it be all completed items?)
+To delete an individual item (whether completed or not), click on the X that appears when your mouse hovers over that item. If you wish to delete all completed items, then you can simply click "clear completed" at the bottom of the list.
 
 Please note that once you delete an item from the list, the deletion is permanent and you will not be able to retrieve it later.
 
