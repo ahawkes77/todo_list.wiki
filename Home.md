@@ -9,9 +9,9 @@ The application is simple to use and saves automatically, so you don't risk losi
 
 #### [Code Structure](https://github.com/ahawkes77/todo_list/wiki/Code-Structure)
 
-#### [Architecture](https://github.com/ahawkes77/todo_list/wiki/Architecture)
-
 #### [Testing](https://github.com/ahawkes77/todo_list/wiki/Testing)
+
+#### [Auditing](https://github.com/ahawkes77/todo_list/wiki/Auditing)
 
 #### [Issues](https://github.com/ahawkes77/todo_list/wiki/Issues)
 
