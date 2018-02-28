@@ -1,7 +1,7 @@
 ##### [Home](https://github.com/ahawkes77/todo_list/wiki)
 ##### [Running the Application](https://github.com/ahawkes77/todo_list/wiki/Running-the-Application)
 ##### [Code Structure](https://github.com/ahawkes77/todo_list/wiki/Code-Structure)
-##### [Architecture](https://github.com/ahawkes77/todo_list/wiki/Architecture)
 ##### [Testing](https://github.com/ahawkes77/todo_list/wiki/Testing)
+##### [Auditing](https://github.com/ahawkes77/todo_list/wiki/Auditing)
 ##### [Issues](https://github.com/ahawkes77/todo_list/wiki/Issues)
 ##### [Enhancements](https://github.com/ahawkes77/todo_list/wiki/Enhancements)
