@@ -12,4 +12,6 @@ There were also a number of specs which were set up. These can be viewed in the
 
 The code at the moment is reasonably tight and works well. However, the application is still in its developmental phase and it would be good to build in some additional features (see [enhancements]( https://github.com/ahawkes77/todo_list/wiki/Enhancement)). 
 
-When implementing some of these additional features, it will be possible to leverage of some of the existing code, however, there is a risk of duplication. When the process has been completed, it might be useful to do some tree shaking and get rid of any dead code. I recommend using rollout to do this. It is simple to install and you can find instructions on how to do this by [clicking here]( https://www.npmjs.com/package/rollout).
+When implementing some of these additional features, it will be possible to leverage of some of the existing code, however, there is a risk of duplication. When the process has been completed, it might be useful to do some tree shaking and get rid of any dead code. 
+
+I recommend using rollup to do this. Install with npm install --global rollup. Rollup can be used either through a command line interface with an optional configuration file, or else through its JavaScript API. Run rollup --help to see the available options and parameters. The starter project templates, rollup-starter-lib and rollup-starter-app, demonstrate common configuration options, and more detailed instructions are available throughout the user guide.
