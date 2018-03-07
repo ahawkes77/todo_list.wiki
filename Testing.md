@@ -14,4 +14,10 @@ The code at the moment is reasonably tight and works well. However, the applicat
 
 When implementing some of these additional features, it will be possible to leverage of some of the existing code, however, there is a risk of duplication. When the process has been completed, it might be useful to do some tree shaking and get rid of any dead code. 
 
-I recommend using rollup to do this. Install with npm install --global rollup. Rollup can be used either through a command line interface with an optional configuration file, or else through its JavaScript API. Run rollup --help to see the available options and parameters. The starter project templates, rollup-starter-lib and rollup-starter-app, demonstrate common configuration options, and more detailed instructions are available throughout the user guide.
+I recommend using rollup to do this. 
+
+>Install with npm install --global rollup. 
+
+Rollup can be used either through a command line interface with an optional configuration file, or else through its JavaScript API. 
+
+Run rollup --help to see the available options and parameters. The starter project templates, rollup-starter-lib and rollup-starter-app, demonstrate common configuration options, and more detailed instructions are available throughout the user guide.
