@@ -8,7 +8,7 @@ The application is simple to use and saves automatically, so you don't risk losi
 
 To download this todo list, 
 
-![clone from github](https://github.com/ahawkes77/todo_list/todo_list/demo1.gif)
+![clone from github](https://github.com/ahawkes77/todo_list/blob/master/demo1.gif)
 
 
 
