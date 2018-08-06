@@ -4,12 +4,6 @@ Welcome to the todo list application! This application will allow you to keep a 
 
 The application is simple to use and saves automatically, so you don't risk losing items when you close the application.
 
-### Quick Start
-
-To download this todo list, 
-
-![clone from github](https://github.com/ahawkes77/todo_list/blob/master/images/demo1.gif)
-
 
 ### Configuration
 
