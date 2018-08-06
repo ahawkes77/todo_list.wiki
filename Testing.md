@@ -18,10 +18,10 @@ I recommend using rollup to do this.
 
 >Install with npm install --global rollup. 
 
-![rollup1](https://github.com/ahawkes77/todo_list/blob/master/images/rollup5.jpg)
+![rollup1](https://github.com/ahawkes77/todo_list/blob/master/images/rollup1.jpg)
 
 
-![rollup2](https://github.com/ahawkes77/todo_list/blob/master/images/rollup4.jpg)
+![rollup2](https://github.com/ahawkes77/todo_list/blob/master/images/rollup2.jpg)
 
 Rollup can be used either through a command line interface with an optional configuration file, or else through its JavaScript API. 
 
