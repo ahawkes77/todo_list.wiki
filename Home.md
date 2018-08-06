@@ -4,7 +4,7 @@ Welcome to the todo list application! This application will allow you to keep a 
 
 The application is simple to use and saves automatically, so you don't risk losing items when you close the application.
 
-###Quick Start
+### Quick Start
 
 To download this todo list, 
 
