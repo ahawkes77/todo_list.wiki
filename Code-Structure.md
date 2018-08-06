@@ -5,21 +5,168 @@ The code is written in vanilla JS and is modularised to make it easier to set up
 >To view the actual code, please click on the file name.
 
 [app.js](https://github.com/ahawkes77/todo_list/blob/master/js/app.js) This sets up a brand new todo list.
-[controller.js](https://github.com/ahawkes77/todo_list/blob/master/js/controller.js) – This takes a model and view and acts as the controller between them. It also: 
--	loads and initialises the view 
--	Will get all items and display them in the todo-list 
--	Renders all active and completed tasks
--	Triggers, finishes and cancels the item editing mode successfully 
--	By giving item an ID it will find the DOM element matching that ID, remove it from the DOM and also remove it from storage 
--	Will remove all completed items from the DOM and storage 
--	Gives it an ID of a model and a checkbox and it will update the item in storage based on the checkbox’s state 
--	Will toggle ALL checkboxes’ on/off state and completeness of models. 
--	Updates the pieces of the page which change, depending on the remaining number of todos
--	Re-filters the todo items based on the active route 
--	Forces a re-painting of todo items 
--	Update the elements on the page, which change with each completed todo 
--	If the last active route isn’t “ALL” or we’re switching routes, we re-create the todo item elements
--	Store a reference to the active route, allowing us to re-filter todo items as they are marked complete or incomplete.
+
+[controller.js](https://github.com/ahawkes77/todo_list/blob/master/js/controller.js)
+
+<details>
+  <summary>
+This takes a model and view and acts as the controller between them.
+  </summary>
+<br>
+function Controller(model, view) {
+		var self = this;
+		self.model = model;
+		self.view = view;
+
+		self.view.bind('newTodo', function (title) {
+			self.addItem(title);
+		});
+
+		self.view.bind('itemEdit', function (item) {
+			self.editItem(item.id);
+		});
+
+		self.view.bind('itemEditDone', function (item) {
+			self.editItemSave(item.id, item.title);
+		});
+
+		self.view.bind('itemEditCancel', function (item) {
+			self.editItemCancel(item.id);
+		});
+
+		self.view.bind('itemRemove', function (item) {
+			self.removeItem(item.id);
+		});
+
+		self.view.bind('itemToggle', function (item) {
+			self.toggleComplete(item.id, item.completed);
+		});
+
+		self.view.bind('removeCompleted', function () {
+			self.removeCompletedItems();
+		});
+
+		self.view.bind('toggleAll', function (status) {
+			self.toggleAll(status.completed);
+		});
+	}
+</details>
+
+<details>
+  <summary>
+Loads and initialises the view 
+  </summary>
+<br>	INsert function here
+</details>
+
+<details>
+  <summary>
+Will get all items and display them in the todo-list 
+  </summary>
+<br>	Controller.prototype.showAll = function () {
+		var self = this;
+		self.model.read(function (data) {
+			self.view.render('showEntries', data);
+		});
+	};
+</details>
+
+<details>
+  <summary>
+Renders all active and completed tasks
+  </summary>
+<br>	Controller.prototype.showActive = function () {
+		var self = this;
+		self.model.read({ completed: false }, function (data) {
+			self.view.render('showEntries', data);
+		});
+	};
+<br>
+	Controller.prototype.showCompleted = function () {
+		var self = this;
+		self.model.read({ completed: true }, function (data) {
+			self.view.render('showEntries', data);
+		});
+	};
+</details>
+
+<details>
+  <summary>
+Triggers, finishes and cancels the item editing mode successfully 
+  </summary>
+Insert function here
+</details>
+
+<details>
+  <summary>
+By giving item an ID it will find the DOM element matching that ID, remove it from the DOM and also remove it from storage
+  </summary>
+Insert function here
+</details>
+	
+<details>
+  <summary>
+Will remove all completed items from the DOM and storage
+  </summary>
+Insert function here
+</details>
+	 
+<details>
+  <summary>
+Gives it an ID of a model and a checkbox and it will update the item in storage based on the checkbox’s state 
+  </summary>
+Insert function here
+</details>
+	 
+<details>
+  <summary>
+Will toggle ALL checkboxes’ on/off state and completeness of models. 
+  </summary>
+Insert function here
+</details>
+	
+<details>
+  <summary>
+Updates the pieces of the page which change, depending on the remaining number of todos
+  </summary>
+Insert function here
+</details>
+
+<details>
+  <summary>
+Re-filters the todo items based on the active route 
+  </summary>
+Insert function here
+</details>
+	
+<details>
+  <summary>
+Forces a re-painting of todo items 
+  </summary>
+Insert function here
+</details>
+
+<details>
+  <summary>
+Update the elements on the page, which change with each completed todo   
+</summary>
+Insert function here
+</details>
+
+<details>
+  <summary>
+If the last active route isn’t “ALL” or we’re switching routes, we re-create the todo item elements
+   </summary>
+Insert function here
+</details>
+	
+<details>
+  <summary>
+Store a reference to the active route, allowing us to re-filter todo items as they are marked complete or incomplete.   </summary>
+Insert function here
+</details>
+
+<br>
 
 [helpers.js](https://github.com/ahawkes77/todo_list/blob/master/js/helpers.js) This attaches a handler to event for all elements that match the selector, now or in the future, based on a root element.
 
