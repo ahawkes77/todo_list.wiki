@@ -12,8 +12,8 @@ The code is written in vanilla JS and is modularised to make it easier to set up
   <summary>
 This takes a model and view and acts as the controller between them.
   </summary>
-<br>
-function Controller(model, view) {
+
+          function Controller(model, view) {
 		var self = this;
 		self.model = model;
 		self.view = view;
@@ -50,20 +50,28 @@ function Controller(model, view) {
 			self.toggleAll(status.completed);
 		});
 	}
+
 </details>
 
 <details>
   <summary>
 Loads and initialises the view 
   </summary>
-<br>	INsert function here
+	
+        Controller.prototype.setView = function (locationHash) {
+		var route = locationHash.split('/')[1];
+		var page = route ||;
+		this._updateFilterState(page);
+	};
+
 </details>
 
 <details>
   <summary>
 Will get all items and display them in the todo-list 
   </summary>
-<br>	Controller.prototype.showAll = function () {
+
+          Controller.prototype.showAll = function () {
 		var self = this;
 		self.model.read(function (data) {
 			self.view.render('showEntries', data);
@@ -75,13 +83,14 @@ Will get all items and display them in the todo-list
   <summary>
 Renders all active and completed tasks
   </summary>
-<br>	Controller.prototype.showActive = function () {
+
+       Controller.prototype.showActive = function () {
 		var self = this;
 		self.model.read({ completed: false }, function (data) {
 			self.view.render('showEntries', data);
 		});
 	};
-<br>
+
 	Controller.prototype.showCompleted = function () {
 		var self = this;
 		self.model.read({ completed: true }, function (data) {
@@ -94,76 +103,195 @@ Renders all active and completed tasks
   <summary>
 Triggers, finishes and cancels the item editing mode successfully 
   </summary>
-Insert function here
+
+        Controller.prototype.editItem = function (id) {
+		var self = this;
+		self.model.read(id, function (data) {
+			self.view.render('editItem', {id: id, title: data[0].title});
+		});
+	};
+
+	Controller.prototype.editItemSave = function (id, title) {
+		var self = this;
+
+		while (title[0] === " ") {
+			title = title.slice(1);
+		}
+
+		while (title[title.length-1] === " ") {
+			title = title.slice(0, -1);
+		}
+
+		if (title.length !== 0) {
+			self.model.update(id, {title: title}, function () {
+				self.view.render('editItemDone', {id: id, title: title});
+			});
+		} else {
+			self.removeItem(id);
+		}
+	};
+
+         Controller.prototype.editItemCancel = function (id) {
+		var self = this;
+		self.model.read(id, function (data) {
+			self.view.render('editItemDone', {id: id, title: data[0].title});
+		});
+	};
+
 </details>
 
 <details>
   <summary>
 By giving item an ID it will find the DOM element matching that ID, remove it from the DOM and also remove it from storage
   </summary>
-Insert function here
+
+      Controller.prototype.removeItem = function (id) {
+		var self = this;
+		var items;
+		self.model.read(function(data) {
+			items = data;
+		});
+
+		items.forEach(function(item) {
+			if (item.id === id) {
+				console.log("Element with ID: " + id + " has been removed.");
+			}
+		});
+
+		self.model.remove(id, function () {
+			self.view.render('removeItem', id);
+		});
+
+		self._filter();
+	};
+
 </details>
 	
 <details>
   <summary>
 Will remove all completed items from the DOM and storage
   </summary>
-Insert function here
+
+	Controller.prototype.removeCompletedItems = function () {
+		var self = this;
+		self.model.read({ completed: true }, function (data) {
+			data.forEach(function (item) {
+				self.removeItem(item.id);
+			});
+		});
+
+		self._filter();
+	};
 </details>
 	 
 <details>
   <summary>
 Gives it an ID of a model and a checkbox and it will update the item in storage based on the checkbox’s state 
   </summary>
-Insert function here
+
+	Controller.prototype.toggleComplete = function (id, completed, silent) {
+		var self = this;
+		self.model.update(id, { completed: completed }, function () {
+			self.view.render('elementComplete', {
+				id: id,
+				completed: completed
+			});
+		});
+
+		if (!silent) {
+			self._filter();
+		}
+	};
 </details>
 	 
 <details>
   <summary>
 Will toggle ALL checkboxes’ on/off state and completeness of models. 
   </summary>
-Insert function here
+
+	Controller.prototype.toggleAll = function (completed) {
+		var self = this;
+		self.model.read({ completed: !completed }, function (data) {
+			data.forEach(function (item) {
+				self.toggleComplete(item.id, completed, true);
+			});
+		});
+
+		self._filter();
+	};
 </details>
 	
 <details>
   <summary>
 Updates the pieces of the page which change, depending on the remaining number of todos
   </summary>
-Insert function here
+
+	Controller.prototype._updateCount = function () {
+		var self = this;
+		self.model.getCount(function (todos) {
+			self.view.render('updateElementCount', todos.active);
+			self.view.render('clearCompletedButton', {
+				completed: todos.completed,
+				visible: todos.completed > 0
+			});
+
+			self.view.render('toggleAll', {checked: todos.completed === todos.total});
+			self.view.render('contentBlockVisibility', {visible: todos.total > 0});
+		});
+	};
+
 </details>
 
 <details>
   <summary>
 Re-filters the todo items based on the active route 
   </summary>
-Insert function here
+
+	Controller.prototype._filter = function (force) {
+		var activeRoute = this._activeRoute.charAt(0).toUpperCase() + this._activeRoute.substr(1);
+
+		// Update the elements on the page, which change with each completed todo
+		this._updateCount();
+
+		// If the last active route isn't "All", or we're switching routes, we
+		// re-create the todo item elements, calling:
+		//   this.show[All|Active|Completed]();
+		if (force || this._lastActiveRoute !== 'All' || this._lastActiveRoute !== activeRoute) {
+			this['show' + activeRoute]();
+		}
+
+		this._lastActiveRoute = activeRoute;
+	};
 </details>
 	
-<details>
-  <summary>
-Forces a re-painting of todo items 
-  </summary>
-Insert function here
-</details>
-
-<details>
-  <summary>
-Update the elements on the page, which change with each completed todo   
-</summary>
-Insert function here
-</details>
 
 <details>
   <summary>
 If the last active route isn’t “ALL” or we’re switching routes, we re-create the todo item elements
    </summary>
-Insert function here
+
+		if (force || this._lastActiveRoute !== 'All' || this._lastActiveRoute !== activeRoute) {
+			this['show' + activeRoute]();
+		}
+
+		this._lastActiveRoute = activeRoute;
+	};
 </details>
 	
 <details>
   <summary>
 Store a reference to the active route, allowing us to re-filter todo items as they are marked complete or incomplete.   </summary>
-Insert function here
+
+      this._activeRoute = currentPage;
+
+		if (currentPage === '') {
+			this._activeRoute = 'All';
+		}
+
+		this._filter();
+
+		this.view.render('setFilter', currentPage);
+
 </details>
 
 <br>
