@@ -18,6 +18,11 @@ I recommend using rollup to do this.
 
 >Install with npm install --global rollup. 
 
+![rollup1](https://github.com/ahawkes77/todo_list/blob/master/images/rollup1.gif)
+
+
+![rollup2](https://github.com/ahawkes77/todo_list/blob/master/images/rollup2.gif)
+
 Rollup can be used either through a command line interface with an optional configuration file, or else through its JavaScript API. 
 
 Run rollup --help to see the available options and parameters. The starter project templates, rollup-starter-lib and rollup-starter-app, demonstrate common configuration options, and more detailed instructions are available throughout the user guide.
