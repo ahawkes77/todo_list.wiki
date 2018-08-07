@@ -1,6 +1,5 @@
 ##### [Home](https://github.com/ahawkes77/todo_list/wiki)
 ##### [Quick Start](https://github.com/ahawkes77/todo_list/wiki/Quick-Start) 
-##### [Running the Application](https://github.com/ahawkes77/todo_list/wiki/Running-the-Application)
 ##### [Code Structure](https://github.com/ahawkes77/todo_list/wiki/Code-Structure)
 ##### [Testing](https://github.com/ahawkes77/todo_list/wiki/Testing)
 ##### [Auditing](https://github.com/ahawkes77/todo_list/wiki/Auditing)
