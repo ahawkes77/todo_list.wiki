@@ -17,15 +17,3 @@ Structuring the code in this way has several advantages. The code can be better 
 For more information on MVC architecture, see these useful resources. 
 * https://developer.chrome.com/apps/app_frameworks
 
-#### [Running the Application](https://github.com/ahawkes77/todo_list/wiki/Running-the-Application)
-
-#### [Code Structure](https://github.com/ahawkes77/todo_list/wiki/Code-Structure)
-
-#### [Testing](https://github.com/ahawkes77/todo_list/wiki/Testing)
-
-#### [Auditing](https://github.com/ahawkes77/todo_list/wiki/Auditing)
-
-#### [Issues](https://github.com/ahawkes77/todo_list/wiki/Issues)
-
-#### [Enhancements](https://github.com/ahawkes77/todo_list/wiki/Enhancements)
-
