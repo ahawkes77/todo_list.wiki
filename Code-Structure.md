@@ -4,7 +4,30 @@ The code is written in vanilla JS and is modularised to make it easier to set up
 >The following provides an overview of the code structure of the todo application.
 >To view the actual code, please click on the file name.
 
-[app.js](https://github.com/ahawkes77/todo_list/blob/master/js/app.js) This sets up a brand new todo list.
+[app.js](https://github.com/ahawkes77/todo_list/blob/master/js/app.js) 
+<details>
+ <summary>
+This sets up a brand new todo list.
+</summary>
+
+    function Todo(name) {
+		this.storage = new app.Store(name);
+		this.model = new app.Model(this.storage);
+		this.template = new app.Template();
+		this.view = new app.View(this.template);
+		this.controller = new app.Controller(this.model, this.view);
+	}
+
+	var todo = new Todo('todos-vanillajs');
+
+	function setView() {
+		todo.controller.setView(document.location.hash);
+	}
+	$on(window, 'load', setView);
+	$on(window, 'hashchange', setView);
+</details>
+
+<br>
 
 [controller.js](https://github.com/ahawkes77/todo_list/blob/master/js/controller.js)
 
