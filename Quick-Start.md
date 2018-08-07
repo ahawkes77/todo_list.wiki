@@ -5,6 +5,8 @@ To download this todo list, open the command prompt, select the directory where 
 ![clone from github](https://github.com/ahawkes77/todo_list/blob/master/images/demo1.gif)
 
 
+### Using the Application
+
 #### Create
 
 When you open the application for the first time, you will be able to start entering items on the todo list. Simply enter the item that you wish to include in the text input field and press enter (check).
