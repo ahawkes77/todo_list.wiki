@@ -1,8 +1,23 @@
 ### Code Structure
 
+#### Configuration
+
+The architecture of this code is built on MVC principles. This separates the JS code into three distinct components: 
+* Model: manages the data, logic and rules of the application
+* View: presents and visualises the model for the user
+* Controller: accepts input and converts it to commands for either the model or the view
+
+Structuring the code in this way has several advantages. The code can be better managed as the key functions are modularised and organised according to their use. This in turn enables greater opportunities for scaling up the application as the code can be reused and extended more easily.
+
+For more information on MVC architecture, see these useful resources. 
+* https://developer.chrome.com/apps/app_frameworks
+
+#### JS files
+
 The code is written in vanilla JS and is modularised to make it easier to set up the framework. This has a number of advantages. It allows us to divide up the functionality of our application, offer code reusability and extend the code easily in the event that it forms the basis of a new, analogous program.
+
 >The following provides an overview of the code structure of the todo application.
->To view the actual code, please click on the file name.
+>To view the actual code, please click on the file name. To see the individual functions, expand the description below.
 
 [app.js](https://github.com/ahawkes77/todo_list/blob/master/js/app.js) 
 <details>
