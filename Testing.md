@@ -14,12 +14,13 @@ The code at the moment is reasonably tight and works well. However, the applicat
 
 When implementing some of these additional features, it will be possible to leverage of some of the existing code, however, there is a risk of duplication. When the process has been completed, it might be useful to do some tree shaking and get rid of any dead code. 
 
-I recommend using rollup to do this. 
+I recommend using rollup to do this. This can be installed through the command prompt:
 
->Install with npm install --global rollup. 
 
 ![rollup1](https://github.com/ahawkes77/todo_list/blob/master/images/rollup1.jpg)
 
+
+To check that it has been installed correctly, type the following into the command prompt.
 
 ![rollup2](https://github.com/ahawkes77/todo_list/blob/master/images/rollup2.jpg)
 
