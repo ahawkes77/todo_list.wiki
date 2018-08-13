@@ -353,6 +353,7 @@ This attaches a handler to event for all elements that match the selector, now o
 		}
 </details>
 <br>
+
 [model.js](https://github.com/ahawkes77/todo_list/blob/master/js/model.js)
 <br>
 <details>
@@ -361,18 +362,22 @@ This creates a new Model instance and hooks up the storage. It creates a new tod
 </summary>
 </details>
 
-
-
-<details>
-<summary>
-</summary>
-</details>
-
 <br>
 
-[store.js](https://github.com/ahawkes77/todo_list/blob/master/js/store.js)  This creates a new client side storage object and will create an empty collection if no collection already exists. It finds items based on a query given to a JS object and will retrieve all data from the collection. It will save the given data to the DB. If no item exists, it will create a new item, otherwise it will simply update an existing item’s properties. If an ID was actually given, it will find the item and update each property. It will remove an item from the Store based on its ID.
-[template.js](https://github.com/ahawkes77/todo_list/blob/master/js/template.js) This sets up defaults for all the Template methods such as a default template. It creates an li HTML string and returns it for placement in your app. Note – in real life, you should be using a templating engine such as Mustache or Handlebars, however, this is a vanilla js example. Displays a counter of how many to dos are left to complete. Updates the text within the “clear completed” button.
+[store.js](https://github.com/ahawkes77/todo_list/blob/master/js/store.js)  
+<br>
+This creates a new client side storage object and will create an empty collection if no collection already exists. It finds items based on a query given to a JS object and will retrieve all data from the collection. It will save the given data to the DB. If no item exists, it will create a new item, otherwise it will simply update an existing item’s properties. If an ID was actually given, it will find the item and update each property. It will remove an item from the Store based on its ID.
+<br>
 
-[view.js](https://github.com/ahawkes77/todo_list/blob/master/js/view.js) - View that abstracts away the browser’s DOM completely. It has two simple entry points:
+[template.js](https://github.com/ahawkes77/todo_list/blob/master/js/template.js) 
+<br>
+
+This sets up defaults for all the Template methods such as a default template. It creates an li HTML string and returns it for placement in your app. Note – in real life, you should be using a templating engine such as Mustache or Handlebars, however, this is a vanilla js example. Displays a counter of how many to dos are left to complete. Updates the text within the “clear completed” button.
+<br>
+
+[view.js](https://github.com/ahawkes77/todo_list/blob/master/js/view.js) 
+<br>
+
+View that abstracts away the browser’s DOM completely. It has two simple entry points:
 - bind (eventName, handler): takes a todo application event and registers the handler;
 - render(command, parameterObject): renders the given command with the options.
