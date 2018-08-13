@@ -1,4 +1,4 @@
-##### [Home](https://github.com/ahawkes77/todo_list/wiki)
+##### [Introduction](https://github.com/ahawkes77/todo_list/wiki/Introduction)
 ##### [Quick Start](https://github.com/ahawkes77/todo_list/wiki/Quick-Start) 
 ##### [Code Structure](https://github.com/ahawkes77/todo_list/wiki/Code-Structure)
 ##### [Testing](https://github.com/ahawkes77/todo_list/wiki/Testing)
