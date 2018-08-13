@@ -334,9 +334,41 @@ Store a reference to the active route, allowing us to re-filter todo items as th
 
 <br>
 
-[helpers.js](https://github.com/ahawkes77/todo_list/blob/master/js/helpers.js) This attaches a handler to event for all elements that match the selector, now or in the future, based on a root element.
+[helpers.js](https://github.com/ahawkes77/todo_list/blob/master/js/helpers.js) 
+<br>
+<details>
+<summary>
+This attaches a handler to event for all elements that match the selector, now or in the future, based on a root element.
+</summary>
 
-[model.js](https://github.com/ahawkes77/todo_list/blob/master/js/model.js) – This creates a new Model instance and hooks up the storage. It creates a new todo model as well as finds and returns a model in storage. If no query is given, it will simply return everything. If you pass in a string or a number, it will look that up as the ID of the model to find. Lastly, you can pass it an object to match against.  It Updates a model by giving it an ID, data to update and a callback to fire when the update is complete. It will remove a model from storage  and return  a count of all todos;
+            window.$delegate = function (target, selector, type, handler) {
+		function dispatchEvent(event) {
+			var targetElement = event.target;
+			var potentialElements = window.qsa(selector, target);
+			var hasMatch = Array.prototype.indexOf.call(potentialElements, targetElement) >= 0;
+
+			if (hasMatch) {
+				handler.call(targetElement, event);
+			}
+		}
+</details>
+<br>
+[model.js](https://github.com/ahawkes77/todo_list/blob/master/js/model.js)
+<br>
+<details>
+<summary>
+This creates a new Model instance and hooks up the storage. It creates a new todo model as well as finds and returns a model in storage. If no query is given, it will simply return everything. If you pass in a string or a number, it will look that up as the ID of the model to find. Lastly, you can pass it an object to match against.  It Updates a model by giving it an ID, data to update and a callback to fire when the update is complete. It will remove a model from storage  and return  a count of all todos;
+</summary>
+</details>
+
+
+
+<details>
+<summary>
+</summary>
+</details>
+
+<br>
 
 [store.js](https://github.com/ahawkes77/todo_list/blob/master/js/store.js)  This creates a new client side storage object and will create an empty collection if no collection already exists. It finds items based on a query given to a JS object and will retrieve all data from the collection. It will save the given data to the DB. If no item exists, it will create a new item, otherwise it will simply update an existing item’s properties. If an ID was actually given, it will find the item and update each property. It will remove an item from the Store based on its ID.
 [template.js](https://github.com/ahawkes77/todo_list/blob/master/js/template.js) This sets up defaults for all the Template methods such as a default template. It creates an li HTML string and returns it for placement in your app. Note – in real life, you should be using a templating engine such as Mustache or Handlebars, however, this is a vanilla js example. Displays a counter of how many to dos are left to complete. Updates the text within the “clear completed” button.
