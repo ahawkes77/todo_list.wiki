@@ -24,6 +24,5 @@ To check that it has been installed correctly, type the following into the comma
 
 ![rollup2](https://github.com/ahawkes77/todo_list/blob/master/images/rollup2.jpg)
 
-Rollup can be used either through a command line interface with an optional configuration file, or else through its JavaScript API. 
 
-Run rollup --help to see the available options and parameters. The starter project templates, rollup-starter-lib and rollup-starter-app, demonstrate common configuration options, and more detailed instructions are available throughout the user guide.
+To access a more detailed help guide, run rollup --help to see the available options and parameters. 
